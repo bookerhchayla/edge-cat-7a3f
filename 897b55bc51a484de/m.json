@@ -1,0 +1,1 @@
+{"fmt":0,"env":"test","version":1,"issued_at":"2027-01-01T17:18:04Z","not_after":"2027-01-31T17:18:04Z","apps":[{"app_id":"i4a70rcuqnxr","entry_domains":[{"origin":"https://web-sc.orbitkiln.com","status":"warm"}],"api_domains":[{"origin":"https://api-sc.orbitkiln.com","status":"warm","healthz_token":"s-651944d5bc934199"}]}]}
